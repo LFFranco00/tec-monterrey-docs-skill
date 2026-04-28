@@ -1,0 +1,14 @@
+{
+  "titulo": "El impacto de la inteligencia artificial generativa en la educación superior",
+  "subtitulo": "Reflexión crítica sobre oportunidades y riesgos pedagógicos",
+  "materia": "Pensamiento Crítico para los Desafíos Contemporáneos",
+  "profesor": "Dra. Mariana Solís Hernández",
+  "campus": "Campus Monterrey",
+  "fecha": "Monterrey, N.L., a 28 de abril de 2026",
+  "modalidad": "individual",
+  "alumnos": [
+    {"nombre": "Luis Fernando Franco González", "matricula": "A01234567"}
+  ],
+  "contenido_md": "# Introducción\n\nLa irrupción de modelos generativos como Claude y GPT ha transformado en menos de tres años la manera en que estudiantes y docentes producen, evalúan y discuten conocimiento. Este ensayo argumenta que la integración responsable de estas herramientas en la educación superior **no es opcional**, sino una competencia que el Tec debe formalizar dentro de sus modelos educativos.\n\n## Contexto\n\nLas universidades enfrentan una tensión clara: prohibir el uso de IA generativa preserva la evaluación tradicional pero ignora las habilidades que el mercado laboral ya exige; permitirlo sin marco pedagógico corre el riesgo de degradar el pensamiento autónomo del alumno.\n\n## Argumentos centrales\n\n1. La IA generativa actúa como **andamiaje cognitivo**, no como sustituto del razonamiento.\n2. La evaluación debe migrar de productos finales a procesos verificables.\n3. La alfabetización en IA es una competencia transversal, comparable a la lectoescritura digital de hace dos décadas.\n\n## Evidencia empírica\n\n| Universidad | Política 2025 | Resultado reportado |\n|---|---|---|\n| MIT | Uso permitido con declaración | +18 % en calidad de proyectos |\n| Stanford | Integrado al currículo | Reducción de plagio detectado |\n| Tec de Monterrey | Política institucional vigente | Pendiente de evaluación longitudinal |\n\n## Discusión\n\nEl riesgo real no es que los estudiantes usen IA, sino que la usen *sin entender qué están delegando*. Una respuesta generada y aceptada sin crítica empobrece tanto como una respuesta copiada de un compañero.\n\n## Conclusión\n\nLa institución que mejor prepare a sus egresados será la que enseñe a **conversar con la IA**, no a temerla ni a esconderla. El Tec, por su modelo TEC21, está en posición privilegiada para liderar este cambio.\n\n---\n\n*Ensayo entregado como parte de la evidencia 2 del bloque.*",
+  "output": "/tmp/tec-monterrey-docs-repo/examples/output/individual_ensayo.docx"
+}

@@ -1,0 +1,23 @@
+{
+  "skill_name": "tec-monterrey-docs",
+  "evals": [
+    {
+      "id": 1,
+      "name": "individual-ensayo-historia",
+      "prompt": "Hola, necesito que me armes un ensayo bonito para entregar en mi clase de Historia de México del profe Roberto Aguilar. El título es 'La Independencia y sus actores olvidados'. Soy individual, mi nombre es Andrea Sofía Treviño Lugo, matrícula A01765432. Aquí va el contenido:\n\n# Introducción\n\nLa narrativa oficial de la Independencia mexicana suele girar en torno a Hidalgo, Morelos e Iturbide, pero detrás de ellos hubo decenas de figuras cuyo papel ha sido sistemáticamente ignorado.\n\n## Las mujeres insurgentes\n\nLeona Vicario y Josefa Ortiz de Domínguez son las más mencionadas, pero también está Mariana Rodríguez del Toro, Manuela Medina y Antonia Nava. Todas ellas aportaron recursos, casas seguras y, en varios casos, levantaron en armas.\n\n## Los caudillos regionales\n\nGuadalupe Victoria operó en Veracruz prácticamente solo durante años. Vicente Guerrero sostuvo la insurgencia en el sur cuando casi todos los demás líderes habían sido fusilados.\n\n## Conclusión\n\nReconocer a estos actores no resta mérito a los grandes nombres; al contrario, vuelve más completa la imagen del proceso independentista.\n\nLa fecha es 27 de abril de 2026, en Monterrey. ¿Me lo armas como Word con la identidad del Tec por favor?",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "grupal-reporte-lab-incompleto",
+      "prompt": "Necesito un reporte de laboratorio para mi clase del Tec, materia de Física Computacional con la profesora Karla Domínguez. Es un trabajo en equipo de 3 personas: yo soy Diego Hernández A01445566, mi compañera es Renata Vázquez A01998877 y el otro es Pablo Sánchez A01334455. El título es 'Simulación del péndulo doble en Python'. Sólo tengo notas sueltas, ayúdame a estructurarlas en un docx con el branding del Tec:\n\n- Implementamos las ecuaciones de Lagrange para el péndulo doble.\n- Usamos Runge-Kutta de orden 4 para integrar.\n- Comparamos el resultado con simulaciones de referencia y la divergencia para condiciones iniciales muy parecidas confirma el comportamiento caótico.\n- Las energías totales se conservan dentro del 0.3% en 30 segundos de simulación.\n- Hicimos un par de animaciones que se incluirán como anexo.\n\nFecha de hoy.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "individual-faltan-datos",
+      "prompt": "Pásame este texto a un Word con el formato del Tec:\n\nLa Inteligencia Artificial generativa ha cambiado la forma de programar. Los desarrolladores ahora trabajan en colaboración con modelos como Claude para resolver tareas más rápido. Sin embargo, esto trae nuevos retos: validar el código generado, mantener el contexto del proyecto y educar a equipos en buenas prácticas.\n\nEl impacto en la educación universitaria es enorme. Las clases de programación están cambiando para enseñar a los alumnos a colaborar con IA, no sólo a competir con ella.",
+      "files": []
+    }
+  ]
+}

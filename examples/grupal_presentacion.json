@@ -1,0 +1,149 @@
+{
+  "titulo": "Sistema de Riego Inteligente HydroTec",
+  "subtitulo": "Defensa final — Bloque de IoT aplicado",
+  "materia": "Tópicos Selectos de Internet de las Cosas",
+  "profesor": "Dra. Ana Patricia Salazar Cortés",
+  "campus": "Campus Monterrey",
+  "fecha": "Monterrey, N.L., a 28 de abril de 2026",
+  "modalidad": "grupal",
+  "equipo_nombre": "Equipo 4 — HydroTec",
+  "alumnos": [
+    {"nombre": "Luis Fernando Franco González", "matricula": "A01234567"},
+    {"nombre": "Andrea Sofía Garza Treviño", "matricula": "A01987654"},
+    {"nombre": "Mauricio Iván Reyes Domínguez", "matricula": "A01567890"}
+  ],
+  "tipo": "defensa",
+  "incluir_cover": true,
+  "incluir_closing": true,
+  "closing_texto": "¡Gracias!",
+  "slides": [
+    {
+      "layout": "agenda",
+      "items": [
+        "Problema y contexto",
+        "Solución propuesta",
+        "Arquitectura del sistema",
+        "Validación experimental",
+        "Resultados",
+        "Conclusiones y siguientes pasos"
+      ]
+    },
+    {
+      "layout": "section",
+      "numero": "01",
+      "titulo": "Problema y contexto",
+      "subtitulo": "Por qué el riego manual ya no alcanza"
+    },
+    {
+      "layout": "stat",
+      "numero": "70 %",
+      "descripcion": "del agua dulce del planeta se destina a la agricultura — y hasta 60 % se desperdicia por riego ineficiente (FAO, 2024)",
+      "fondo_azul": false
+    },
+    {
+      "layout": "content",
+      "titulo": "Contexto regional",
+      "bullets": [
+        "Nuevo León opera bajo estrés hídrico permanente desde 2022.",
+        "Los huertos urbanos del Tec consumen 8 m³/semana en temporada de calor.",
+        "El riego se programa por horario fijo, sin retroalimentación del suelo.",
+        "Las pérdidas por evaporación ocurren entre 11:00 y 16:00 hrs."
+      ]
+    },
+    {
+      "layout": "section",
+      "numero": "02",
+      "titulo": "Solución propuesta",
+      "subtitulo": "Riego cerrado por humedad real del suelo"
+    },
+    {
+      "layout": "two_column",
+      "titulo": "Antes y después",
+      "left": {
+        "titulo": "Riego programado",
+        "bullets": [
+          "Horario fijo",
+          "Sin lectura de humedad",
+          "Riega también en lluvia",
+          "Operario revisa a mano"
+        ]
+      },
+      "right": {
+        "titulo": "HydroTec",
+        "bullets": [
+          "Lazo cerrado por sensor",
+          "Decide cada 5 minutos",
+          "Pausa si llueve o llovió",
+          "Telemetría en dashboard"
+        ]
+      }
+    },
+    {
+      "layout": "section",
+      "numero": "03",
+      "titulo": "Arquitectura del sistema",
+      "subtitulo": "Hardware, firmware y nube"
+    },
+    {
+      "layout": "content",
+      "titulo": "Componentes clave",
+      "bullets": [
+        "ESP32-S3 como nodo de borde, programado en MicroPython.",
+        "Sensores capacitivos de humedad de suelo (3 por parcela).",
+        "Electroválvula de 12 V controlada por relevador de estado sólido.",
+        "Backend ligero en Supabase con dashboard en Next.js.",
+        "MQTT sobre TLS para telemetría cada 30 segundos."
+      ]
+    },
+    {
+      "layout": "section",
+      "numero": "04",
+      "titulo": "Validación experimental",
+      "subtitulo": "Dos semanas de operación continua"
+    },
+    {
+      "layout": "content",
+      "titulo": "Protocolo de prueba",
+      "bullets": [
+        "Parcela A — riego tradicional, parcela B — HydroTec, mismo cultivo (lechuga romana).",
+        "Medición diaria de humedad a 10 cm de profundidad.",
+        "Registro de litros consumidos y biomasa final.",
+        "Duración: 14 días, abril 2026."
+      ]
+    },
+    {
+      "layout": "section",
+      "numero": "05",
+      "titulo": "Resultados",
+      "subtitulo": "Números que hablan"
+    },
+    {
+      "layout": "stat",
+      "numero": "42 %",
+      "descripcion": "menos agua consumida en la parcela con HydroTec, manteniendo la misma biomasa final",
+      "fondo_azul": true
+    },
+    {
+      "layout": "stat",
+      "numero": "94 %",
+      "descripcion": "de uptime del nodo durante las dos semanas de prueba en exterior",
+      "fondo_azul": false
+    },
+    {
+      "layout": "quote",
+      "texto": "El agua no se gestiona con horarios, se gestiona con datos.",
+      "autor": "Dra. Ana Patricia Salazar"
+    },
+    {
+      "layout": "conclusiones",
+      "titulo": "Lo que nos llevamos",
+      "bullets": [
+        "El lazo cerrado por humedad reduce consumo de agua sin afectar el rendimiento.",
+        "El ESP32-S3 con MicroPython es suficiente para nodos de campo de baja potencia.",
+        "La validación más útil no fue de laboratorio, sino dos semanas en exterior.",
+        "Siguientes pasos: piloto de un mes en el huerto urbano del Campus Monterrey."
+      ]
+    }
+  ],
+  "output": "/tmp/tec-monterrey-docs-repo/examples/output/grupal_presentacion.pptx"
+}

@@ -1,0 +1,17 @@
+{
+  "titulo": "Reporte de Laboratorio 3: Caracterización de filtros pasivos RC",
+  "subtitulo": "Respuesta en frecuencia y diagrama de Bode experimental",
+  "materia": "Análisis de Circuitos Eléctricos",
+  "profesor": "Dr. Ramón Martínez Vázquez",
+  "campus": "Campus Monterrey",
+  "fecha": "Monterrey, N.L., a 28 de abril de 2026",
+  "modalidad": "grupal",
+  "equipo_nombre": "Equipo 5 — Laplacianos",
+  "alumnos": [
+    {"nombre": "Luis Fernando Franco González", "matricula": "A01234567"},
+    {"nombre": "Diego Alejandro Cervantes Ortiz", "matricula": "A01765432"},
+    {"nombre": "Valeria Montserrat Aguirre Lozano", "matricula": "A01345678"}
+  ],
+  "contenido_md": "# Objetivo\n\nDeterminar experimentalmente la frecuencia de corte de un filtro pasa-bajas RC y de un filtro pasa-altas RC, contrastar los resultados con el modelo teórico de primer orden y evaluar las desviaciones por tolerancia de los componentes.\n\n# Marco teórico\n\nUn filtro RC de primer orden tiene una frecuencia de corte definida por:\n\nfc = 1 / (2 * pi * R * C)\n\nLa caída a la frecuencia de corte es de **−3 dB** respecto a la banda de paso, y la pendiente fuera de la banda es de −20 dB/década.\n\n# Materiales\n\n- Resistencia de 1 kΩ ± 5 %\n- Capacitor cerámico de 100 nF ± 10 %\n- Generador de funciones Rigol DG1022\n- Osciloscopio Tektronix TBS1052B\n- Protoboard y cables banana-cocodrilo\n\n# Procedimiento\n\n1. Armar el circuito pasa-bajas con R = 1 kΩ y C = 100 nF.\n2. Aplicar señal senoidal de 1 Vpp barriendo de 100 Hz a 100 kHz.\n3. Registrar amplitud de salida en al menos 12 puntos por década.\n4. Repetir con la topología pasa-altas.\n5. Calcular ganancia en dB y graficar el diagrama de Bode.\n\n# Resultados\n\n| Frecuencia (Hz) | Vout pasa-bajas (V) | Ganancia (dB) |\n|---|---|---|\n| 100 | 0.99 | −0.09 |\n| 1 000 | 0.95 | −0.45 |\n| 1 600 | 0.71 | −2.97 |\n| 5 000 | 0.30 | −10.46 |\n| 10 000 | 0.15 | −16.48 |\n\nLa frecuencia de corte experimental fue de **1 580 Hz**, contra 1 592 Hz teórico — desviación de 0.75 %, dentro de la tolerancia agregada de los componentes.\n\n# Discusión\n\nLa pendiente medida en la banda de rechazo fue de −19.4 dB/década, consistente con el modelo de primer orden (−20 dB/dec). Las desviaciones se atribuyen a:\n\n- Tolerancia del capacitor cerámico (±10 %).\n- Capacitancia parásita del cableado (estimada ≈ 5 pF).\n- Resolución del osciloscopio en lecturas de baja amplitud.\n\n# Conclusiones\n\n- El modelo teórico de primer orden predice con fidelidad el comportamiento del filtro RC.\n- Una caracterización experimental cuidadosa permite validar diseños antes de migrar a PCB.\n- Para futuros experimentos se sugiere usar capacitores de poliéster (±5 %) para reducir la dispersión.\n\n# Referencias\n\n1. Sedra, A., Smith, K. *Microelectronic Circuits*, 8.ª ed., Oxford University Press, 2020.\n2. Hayt, W., Kemmerly, J. *Análisis de circuitos en ingeniería*, 9.ª ed., McGraw-Hill, 2019.",
+  "output": "/tmp/tec-monterrey-docs-repo/examples/output/grupal_reporte.docx"
+}

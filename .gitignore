@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+env/
+.DS_Store
+.idea/
+.vscode/
+*.log
+# outputs generados — no comitear salvo en examples/
+*.docx
+*.pptx
+*.pdf
+!examples/**/*.docx
+!examples/**/*.pptx
+!dist/*.skill
