@@ -20,7 +20,7 @@ Está hecha para alumnos y profesores del Tec que pierden tiempo cada semana pel
 
 ### Cowork (claude.ai)
 
-1. Descarga `dist/tec-monterrey-docs.skill` de este repo (o el asset de [Releases](#)).
+1. Descarga `dist/tec-monterrey-docs.skill` de este repo (o el asset de [Releases](https://github.com/LFFranco00/tec-monterrey-docs-skill/releases/latest)).
 2. En Cowork, ve a **Skills** → **Save skill** y suelta el archivo.
 3. Listo: la skill se activa sola cuando detecta contexto académico Tec.
 
@@ -42,8 +42,6 @@ El `.skill` también está como asset en cada release:
 ```
 https://github.com/LFFranco00/tec-monterrey-docs-skill/releases/download/v1.0.0/tec-monterrey-docs.skill
 ```
-
-*(El link queda activo después de publicar el release v1.0.0.)*
 
 ## Uso
 
